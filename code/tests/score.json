@@ -1,0 +1,46 @@
+{
+  "cases": 10,
+  "score": 100.0,
+  "per_case": [
+    {
+      "case_id": "UC1-S01",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-S02",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-S03",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-S04",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-S05",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-T01",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-T02",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-T03",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-T04",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC1-T05",
+      "score": 1.0
+    }
+  ]
+}
